@@ -1,0 +1,4 @@
+model_a,model_b,median_difference_b_minus_a,towns_b_larger,towns,wilcoxon_p
+Ridge,RandomForest,3589.9189820474057,20,25,6.365776062011719e-05
+Ridge,MLP,7625.450935543173,20,25,0.0006313323974609375
+RandomForest,MLP,2979.3987933125463,16,25,0.25210392475128174

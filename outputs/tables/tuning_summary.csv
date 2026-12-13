@@ -1,0 +1,13 @@
+feature_set,model,searched,configs,chosen,epochs,train_MAE,val_MAE,val_over_train,near_optimal_range,at_grid_edge,at_natural_limit
+A,Ridge,alpha: 0.001…100000.0 (9),9,alpha=10.0,,52801.46313961184,60068.96875477568,1.1376383377094663,0.001 – 10.0,no,no
+A,KNN,n_neighbors: 1…160 (8); weights: uniform / distance,16,"n_neighbors=10, weights=distance",,10281.60197603829,59187.41322985739,5.756633389212709,10.0 – 20.0,no,no
+A,RandomForest,min_samples_leaf: 1…100 (7); max_features: 0.33…1.0 (3),21,"min_samples_leaf=5, max_features=0.66",,33089.35379512521,53509.196555729766,1.6171121650496798,2.0 – 10.0,no,no
+A,MLP,"alpha: 0.0001…10.0 (7); hidden_layer_sizes: (32,) / (64, 32) / (128, 64)",21,"alpha=0.1, hidden_layer_sizes=(128, 64)",182.0,40917.08228245722,50304.87387561293,1.2294345312393067,0.1 – 0.1,no,no
+A′,Ridge,alpha: 0.001…100000.0 (9),9,alpha=10.0,,34555.98987902086,40886.49115861419,1.1831954836703031,0.001 – 10.0,no,no
+A′,KNN,n_neighbors: 1…160 (8); weights: uniform / distance,16,"n_neighbors=5, weights=distance",,2267.368964582181,42021.97906472561,18.53336608251106,5.0 – 10.0,no,no
+A′,RandomForest,min_samples_leaf: 1…100 (7); max_features: 0.33…1.0 (3),21,"min_samples_leaf=2, max_features=1.0",,12107.505051629145,29762.587792027603,2.458193299537203,1.0 – 2.0,no,max_features=1.0
+A′,MLP,"alpha: 0.0001…10.0 (7); hidden_layer_sizes: (32,) / (64, 32) / (128, 64)",21,"alpha=1.0, hidden_layer_sizes=(128, 64)",53.0,30033.852790006385,37175.390660069286,1.2377829418022324,1.0 – 1.0,no,no
+B,Ridge,alpha: 0.001…100000.0 (9),9,alpha=1000.0,,34182.42361415064,38046.12542909788,1.11303182765975,100.0 – 1000.0,no,no
+B,KNN,n_neighbors: 1…160 (8); weights: uniform / distance,16,"n_neighbors=10, weights=distance",,2266.871944696245,41123.07997044601,18.14089237226693,5.0 – 10.0,no,no
+B,RandomForest,min_samples_leaf: 1…100 (7); max_features: 0.33…1.0 (3),21,"min_samples_leaf=1, max_features=0.66",,9431.5437104922,34085.8866778378,3.614030504881048,1.0 – 5.0,no,min_samples_leaf=1
+B,MLP,"alpha: 0.0001…10.0 (7); hidden_layer_sizes: (32,) / (64, 32) / (128, 64)",21,"alpha=0.1, hidden_layer_sizes=(128, 64)",61.0,26059.062032226742,32199.20486564784,1.2356240921422152,0.1 – 0.1,no,no
