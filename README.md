@@ -1,6 +1,6 @@
 # Predicting Singapore HDB Resale Prices
 
-A university group project, shared with my teammates' agreement. It predicts public-housing resale prices from 2012-2016 transactions and tests how well models transfer to a town they have not seen.
+A group project that predicts Singapore public-housing (HDB) resale prices from 2012-2016 transactions, and tests how well the models transfer to a town they have not seen.
 
 ## Contents
 - `HDB_complete_analysis.ipynb`: the team's full analysis.
