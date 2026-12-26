@@ -7,7 +7,7 @@ scipy==1.17.0
 # Not recorded in the manifest
 matplotlib>=3.8
 threadpoolctl>=3.1
-pyarrow>=15  # only needed by A's notebooks in notebooks(code)/, which read .parquet
+pyarrow>=15  # only needed by notebooks/, which save and read .parquet
 
 # Running the notebook
 ipykernel
